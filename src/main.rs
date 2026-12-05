@@ -100,7 +100,7 @@ fn prepare_icons(ico_path: &Path) -> Icon {
 fn show_easter_egg_toast(ico_path: &Path) {
     let mut toast = Toast::new(Toast::POWERSHELL_APP_ID)
         .title("KTK Edukacja — Blue Gem #387!")
-        .text1("Wylosowano legendarne logo SP w 144x144!")
+        .text1("Wylosowano legendarnego Cadera (Cadra?)!")
         .sound(Some(Sound::Reminder))
         .duration(ToastDuration::Long);
 
@@ -111,7 +111,7 @@ fn show_easter_egg_toast(ico_path: &Path) {
     let _ = toast.show();
 }
 
-/// Generuje Easter Egg #387: kwadratowe logo SP (144x144) rozciągnięte na pełne 1440p (2560x1440)
+/// Generuje Easter Egg #387: kwadratowy Cader (200x200)
 fn generate_cader_logo_wallpaper() -> RgbImage {
     if let Ok(dyn_img) = image::load_from_memory(CADER_BYTES) {
         let mut current = dyn_img.to_rgb8();
